@@ -1,0 +1,277 @@
+{
+  "synthetic": true,
+  "source": "data/tasks.SYNTHETIC.csv (seed=7)",
+  "rows_loaded": 80,
+  "matched_pairs": 40,
+  "headline": {
+    "output_per_engineer_hour_ratio_torus_vs_baseline": 3.0746574172868995,
+    "baseline_accepted_per_engineer_hour": 0.045810221870047546,
+    "torus_accepted_per_engineer_hour": 0.14085073846030022
+  },
+  "workflows": {
+    "baseline": {
+      "tasks": 40,
+      "accepted": 37,
+      "acceptance_rate": 0.925,
+      "total_hours": 807.68,
+      "accepted_per_engineer_hour": 0.045810221870047546,
+      "comments_total": 740,
+      "comments_per_task": 18.5,
+      "comments_per_hour": 0.9162044374009509,
+      "hours": {
+        "drafting_hours": {
+          "mean": 14.64075,
+          "median": 15.435
+        },
+        "review_hours": {
+          "mean": 2.95075,
+          "median": 2.99
+        },
+        "correction_hours": {
+          "mean": 2.6005,
+          "median": 2.54
+        },
+        "total": {
+          "mean": 20.192,
+          "median": 21.46
+        }
+      }
+    },
+    "torus": {
+      "tasks": 40,
+      "accepted": 35,
+      "acceptance_rate": 0.875,
+      "total_hours": 248.49,
+      "accepted_per_engineer_hour": 0.14085073846030022,
+      "comments_total": 479,
+      "comments_per_task": 11.975,
+      "comments_per_hour": 1.9276429634995371,
+      "hours": {
+        "drafting_hours": {
+          "mean": 2.19025,
+          "median": 1.89
+        },
+        "review_hours": {
+          "mean": 2.519,
+          "median": 2.575
+        },
+        "correction_hours": {
+          "mean": 1.503,
+          "median": 1.53
+        },
+        "total": {
+          "mean": 6.21225,
+          "median": 5.98
+        }
+      }
+    }
+  },
+  "paired_total_hours": {
+    "sign_test": {
+      "pairs": 40,
+      "torus_faster": 40,
+      "baseline_faster": 0,
+      "ties": 0,
+      "p_value_two_sided": 1.8189894035458565e-12,
+      "median_hours_saved": 14.735,
+      "mean_hours_saved": 13.97975
+    },
+    "wilcoxon_signed_rank": {
+      "n_nonzero": 40,
+      "w_plus": 820.0,
+      "w_minus": 0
+    }
+  },
+  "by_discipline": {
+    "electrical": {
+      "pairs": 14,
+      "output_per_hour_ratio": 3.805361721463114,
+      "baseline": {
+        "tasks": 14,
+        "accepted": 11,
+        "acceptance_rate": 0.7857142857142857,
+        "total_hours": 270.57,
+        "accepted_per_engineer_hour": 0.04065491370070592,
+        "comments_total": 273,
+        "comments_per_task": 19.5,
+        "comments_per_hour": 1.0089810400266106,
+        "hours": {
+          "drafting_hours": {
+            "mean": 13.830714285714285,
+            "median": 14.27
+          },
+          "review_hours": {
+            "mean": 2.8707142857142856,
+            "median": 2.98
+          },
+          "correction_hours": {
+            "mean": 2.625,
+            "median": 2.105
+          },
+          "total": {
+            "mean": 19.326428571428572,
+            "median": 19.96
+          }
+        }
+      },
+      "torus": {
+        "tasks": 14,
+        "accepted": 13,
+        "acceptance_rate": 0.9285714285714286,
+        "total_hours": 84.03,
+        "accepted_per_engineer_hour": 0.1547066523860526,
+        "comments_total": 176,
+        "comments_per_task": 12.571428571428571,
+        "comments_per_hour": 2.094490063072712,
+        "hours": {
+          "drafting_hours": {
+            "mean": 1.9707142857142856,
+            "median": 1.78
+          },
+          "review_hours": {
+            "mean": 2.468571428571429,
+            "median": 2.48
+          },
+          "correction_hours": {
+            "mean": 1.5628571428571427,
+            "median": 1.5
+          },
+          "total": {
+            "mean": 6.002142857142857,
+            "median": 5.54
+          }
+        }
+      }
+    },
+    "mechanical": {
+      "pairs": 13,
+      "output_per_hour_ratio": 2.7224125917512185,
+      "baseline": {
+        "tasks": 13,
+        "accepted": 13,
+        "acceptance_rate": 1.0,
+        "total_hours": 259.28999999999996,
+        "accepted_per_engineer_hour": 0.05013691233753713,
+        "comments_total": 230,
+        "comments_per_task": 17.692307692307693,
+        "comments_per_hour": 0.8870376798179646,
+        "hours": {
+          "drafting_hours": {
+            "mean": 14.210769230769232,
+            "median": 15.46
+          },
+          "review_hours": {
+            "mean": 2.6284615384615386,
+            "median": 2.57
+          },
+          "correction_hours": {
+            "mean": 3.1061538461538456,
+            "median": 3.67
+          },
+          "total": {
+            "mean": 19.94538461538461,
+            "median": 21.580000000000002
+          }
+        }
+      },
+      "torus": {
+        "tasks": 13,
+        "accepted": 11,
+        "acceptance_rate": 0.8461538461538461,
+        "total_hours": 80.59,
+        "accepted_per_engineer_hour": 0.1364933614592381,
+        "comments_total": 147,
+        "comments_per_task": 11.307692307692308,
+        "comments_per_hour": 1.8240476485916366,
+        "hours": {
+          "drafting_hours": {
+            "mean": 2.1538461538461537,
+            "median": 1.9
+          },
+          "review_hours": {
+            "mean": 2.136923076923077,
+            "median": 2.09
+          },
+          "correction_hours": {
+            "mean": 1.9084615384615384,
+            "median": 2.31
+          },
+          "total": {
+            "mean": 6.19923076923077,
+            "median": 6.29
+          }
+        }
+      }
+    },
+    "process": {
+      "pairs": 13,
+      "output_per_hour_ratio": 2.8028909209307447,
+      "baseline": {
+        "tasks": 13,
+        "accepted": 13,
+        "acceptance_rate": 1.0,
+        "total_hours": 277.82,
+        "accepted_per_engineer_hour": 0.04679288748110287,
+        "comments_total": 237,
+        "comments_per_task": 18.23076923076923,
+        "comments_per_hour": 0.853070333309337,
+        "hours": {
+          "drafting_hours": {
+            "mean": 15.943076923076923,
+            "median": 15.97
+          },
+          "review_hours": {
+            "mean": 3.3592307692307695,
+            "median": 3.29
+          },
+          "correction_hours": {
+            "mean": 2.0684615384615386,
+            "median": 2.4
+          },
+          "total": {
+            "mean": 21.37076923076923,
+            "median": 22.08
+          }
+        }
+      },
+      "torus": {
+        "tasks": 13,
+        "accepted": 11,
+        "acceptance_rate": 0.8461538461538461,
+        "total_hours": 83.87,
+        "accepted_per_engineer_hour": 0.13115535948491713,
+        "comments_total": 156,
+        "comments_per_task": 12.0,
+        "comments_per_hour": 1.8600214617860975,
+        "hours": {
+          "drafting_hours": {
+            "mean": 2.4630769230769234,
+            "median": 1.95
+          },
+          "review_hours": {
+            "mean": 2.9553846153846157,
+            "median": 3.0
+          },
+          "correction_hours": {
+            "mean": 1.033076923076923,
+            "median": 1.37
+          },
+          "total": {
+            "mean": 6.451538461538462,
+            "median": 6.98
+          }
+        }
+      }
+    }
+  },
+  "data_quality_warnings": [
+    "task SYN-016: acceptance mismatch within pair (baseline accepted=True, torus accepted=False) \u2014 output-per-hour comparison for this pair is not apples-to-apples",
+    "task SYN-019: acceptance mismatch within pair (baseline accepted=False, torus accepted=True) \u2014 output-per-hour comparison for this pair is not apples-to-apples",
+    "task SYN-028: acceptance mismatch within pair (baseline accepted=False, torus accepted=True) \u2014 output-per-hour comparison for this pair is not apples-to-apples",
+    "task SYN-029: acceptance mismatch within pair (baseline accepted=True, torus accepted=False) \u2014 output-per-hour comparison for this pair is not apples-to-apples",
+    "task SYN-031: acceptance mismatch within pair (baseline accepted=False, torus accepted=True) \u2014 output-per-hour comparison for this pair is not apples-to-apples",
+    "task SYN-033: acceptance mismatch within pair (baseline accepted=True, torus accepted=False) \u2014 output-per-hour comparison for this pair is not apples-to-apples",
+    "task SYN-035: acceptance mismatch within pair (baseline accepted=True, torus accepted=False) \u2014 output-per-hour comparison for this pair is not apples-to-apples",
+    "task SYN-036: acceptance mismatch within pair (baseline accepted=True, torus accepted=False) \u2014 output-per-hour comparison for this pair is not apples-to-apples"
+  ]
+}
